@@ -1,0 +1,28 @@
+.nav {
+  display: flex;
+  gap: 20px;
+}
+
+.link {
+  position: relative;
+  text-decoration: none;
+  color: #495057;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.link:hover {
+  background-color: #f1f3f5;
+  color: #1c7ed6;
+}
+
+/* Активная ссылка */
+.active {
+  background-color: #1c7ed6;
+  color: white;
+  box-shadow: 0 2px 8px rgba(28, 126, 214, 0.3);
+  transition: all 0.3s ease;
+}

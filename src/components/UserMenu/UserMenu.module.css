@@ -1,0 +1,29 @@
+.container {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.text {
+  font-weight: 700;
+  color: green;
+}
+
+.button {
+  padding: 10px 18px;
+  font-size: 15px;
+  font-weight: 600;
+  background-color: #f03e3e;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+  box-shadow: 0 4px 12px rgba(240, 62, 62, 0.3);
+}
+
+.button:hover,
+.button:focus {
+  background-color: #d63333;
+  transform: translateY(-1px);
+}
